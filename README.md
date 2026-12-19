@@ -7,25 +7,25 @@ A list of popular github projects related to Python web framework (ranked by sta
 
 | Project Name | Stars | Forks | Open Issues | Last Commit |
 | ------------ | ----- | ----- | ----------- | ----------- |
-| [fastapi](https://github.com/fastapi/fastapi) | 105476 | 10391 | 43 | 2026-12-15 10:31:35 |
-| [django](https://github.com/django/django) | 90160 | 34477 | 554 | 2026-12-16 13:47:13 |
-| [flask](https://github.com/pallets/flask) | 73583 | 17360 | 4 | 2026-10-30 15:05:20 |
-| [dash](https://github.com/plotly/dash) | 24545 | 2373 | 425 | 2026-12-16 22:07:26 |
-| [tornado](https://github.com/tornadoweb/tornado) | 22185 | 5643 | 189 | 2026-12-15 21:02:53 |
-| [sanic](https://github.com/sanic-org/sanic) | 18637 | 1629 | 179 | 2026-05-31 19:29:09 |
-| [aiohttp](https://github.com/aio-libs/aiohttp) | 16634 | 2622 | 412 | 2026-12-16 11:53:46 |
-| [starlette](https://github.com/Kludex/starlette) | 12847 | 1497 | 36 | 2026-12-02 13:19:21 |
-| [falcon](https://github.com/falconry/falcon) | 9823 | 1063 | 164 | 2026-12-11 19:33:01 |
-| [bottle](https://github.com/bottlepy/bottle) | 8802 | 1517 | 297 | 2026-11-28 10:59:22 |
-| [hug](https://github.com/hugapi/hug) | 6867 | 391 | 190 | 2023-06-30 13:14:01 |
-| [eve](https://github.com/pyeve/eve) | 6743 | 736 | 30 | 2026-12-12 09:28:55 |
+| [fastapi](https://github.com/fastapi/fastapi) | 105517 | 10401 | 43 | 2026-12-17 21:42:53 |
+| [django](https://github.com/django/django) | 90211 | 34493 | 562 | 2026-12-18 08:44:49 |
+| [flask](https://github.com/pallets/flask) | 73641 | 17364 | 4 | 2026-10-30 15:05:20 |
+| [dash](https://github.com/plotly/dash) | 24545 | 2373 | 425 | 2026-12-17 21:35:34 |
+| [tornado](https://github.com/tornadoweb/tornado) | 22183 | 5643 | 190 | 2026-12-15 21:02:53 |
+| [sanic](https://github.com/sanic-org/sanic) | 18639 | 1631 | 180 | 2026-05-31 19:29:09 |
+| [aiohttp](https://github.com/aio-libs/aiohttp) | 16637 | 2632 | 421 | 2026-12-19 02:57:43 |
+| [starlette](https://github.com/Kludex/starlette) | 12850 | 1498 | 32 | 2026-12-18 21:35:35 |
+| [falcon](https://github.com/falconry/falcon) | 9823 | 1064 | 164 | 2026-12-11 19:33:01 |
+| [bottle](https://github.com/bottlepy/bottle) | 8801 | 1517 | 297 | 2026-11-28 10:59:22 |
+| [hug](https://github.com/hugapi/hug) | 6866 | 391 | 190 | 2023-06-30 13:14:01 |
+| [eve](https://github.com/pyeve/eve) | 6743 | 735 | 30 | 2026-12-12 09:28:55 |
 | [vibora](https://github.com/vibora-io/vibora) | 5574 | 301 | 140 | 2019-02-11 10:54:12 |
 | [pyramid](https://github.com/Pylons/pyramid) | 4105 | 907 | 67 | 2026-12-14 01:15:01 |
-| [quart](https://github.com/pallets/quart) | 3684 | 228 | 29 | 2026-09-12 09:07:19 |
+| [quart](https://github.com/pallets/quart) | 3686 | 228 | 29 | 2026-09-12 09:07:19 |
 | [masonite](https://github.com/MasoniteFramework/masonite) | 2351 | 135 | 1 | 2026-06-07 17:52:11 |
-| [web2py](https://github.com/web2py/web2py) | 2164 | 910 | 356 | 2026-12-11 10:57:56 |
+| [web2py](https://github.com/web2py/web2py) | 2164 | 910 | 357 | 2026-12-18 09:57:43 |
 | [cherrypy](https://github.com/cherrypy/cherrypy) | 1951 | 376 | 282 | 2026-11-14 20:48:56 |
-| [tg2](https://github.com/TurboGears/tg2) | 811 | 86 | 8 | 2026-12-15 23:00:33 |
+| [tg2](https://github.com/TurboGears/tg2) | 811 | 86 | 7 | 2026-12-15 23:00:33 |
 | [Growler](https://github.com/pyGrowler/Growler) | 687 | 22 | 5 | 2020-03-08 07:51:41 |
 | [morepath](https://github.com/morepath/morepath) | 394 | 40 | 78 | 2026-12-07 13:44:25 |
 | [circuits](https://github.com/circuits/circuits) | 315 | 56 | 41 | 2026-10-05 23:20:26 |
@@ -41,4 +41,4 @@ A list of popular github projects related to Python web framework (ranked by sta
 *Charts show the top 10 frameworks by current star count*
 
 
-*Last Automatic Update: 2026-12-17T04:52:19*
+*Last Automatic Update: 2026-12-19T04:06:08*

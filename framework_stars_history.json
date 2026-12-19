@@ -1,8 +1,8 @@
 {
   "metadata": {
     "first_recorded": "2025-07-24T00:08:53.067042Z",
-    "last_updated": "2026-12-17T04:52:19.947727Z",
-    "total_snapshots": 329
+    "last_updated": "2026-12-19T04:06:08.038798Z",
+    "total_snapshots": 330
   },
   "projects": {
     "fastapi": {
@@ -2311,6 +2311,13 @@
           "forks": 10391,
           "open_issues": 43,
           "last_commit": "2026-12-15T10:31:35Z"
+        },
+        {
+          "timestamp": "2026-12-19T04:06:08.038798Z",
+          "stars": 105517,
+          "forks": 10401,
+          "open_issues": 43,
+          "last_commit": "2026-12-17T21:42:53Z"
         }
       ]
     },
@@ -4620,6 +4627,13 @@
           "forks": 34477,
           "open_issues": 554,
           "last_commit": "2026-12-16T13:47:13Z"
+        },
+        {
+          "timestamp": "2026-12-19T04:06:08.038798Z",
+          "stars": 90211,
+          "forks": 34493,
+          "open_issues": 562,
+          "last_commit": "2026-12-18T08:44:49Z"
         }
       ]
     },
@@ -6927,6 +6941,13 @@
           "timestamp": "2026-12-17T04:52:19.947727Z",
           "stars": 73583,
           "forks": 17360,
+          "open_issues": 4,
+          "last_commit": "2026-10-30T15:05:20Z"
+        },
+        {
+          "timestamp": "2026-12-19T04:06:08.038798Z",
+          "stars": 73641,
+          "forks": 17364,
           "open_issues": 4,
           "last_commit": "2026-10-30T15:05:20Z"
         }
@@ -9238,6 +9259,13 @@
           "forks": 2373,
           "open_issues": 425,
           "last_commit": "2026-12-16T22:07:26Z"
+        },
+        {
+          "timestamp": "2026-12-19T04:06:08.038798Z",
+          "stars": 24545,
+          "forks": 2373,
+          "open_issues": 425,
+          "last_commit": "2026-12-17T21:35:34Z"
         }
       ]
     },
@@ -11546,6 +11574,13 @@
           "stars": 22185,
           "forks": 5643,
           "open_issues": 189,
+          "last_commit": "2026-12-15T21:02:53Z"
+        },
+        {
+          "timestamp": "2026-12-19T04:06:08.038798Z",
+          "stars": 22183,
+          "forks": 5643,
+          "open_issues": 190,
           "last_commit": "2026-12-15T21:02:53Z"
         }
       ]
@@ -13856,6 +13891,13 @@
           "forks": 1629,
           "open_issues": 179,
           "last_commit": "2026-05-31T19:29:09Z"
+        },
+        {
+          "timestamp": "2026-12-19T04:06:08.038798Z",
+          "stars": 18639,
+          "forks": 1631,
+          "open_issues": 180,
+          "last_commit": "2026-05-31T19:29:09Z"
         }
       ]
     },
@@ -16165,6 +16207,13 @@
           "forks": 2622,
           "open_issues": 412,
           "last_commit": "2026-12-16T11:53:46Z"
+        },
+        {
+          "timestamp": "2026-12-19T04:06:08.038798Z",
+          "stars": 16637,
+          "forks": 2632,
+          "open_issues": 421,
+          "last_commit": "2026-12-19T02:57:43Z"
         }
       ]
     },
@@ -18474,6 +18523,13 @@
           "forks": 1497,
           "open_issues": 36,
           "last_commit": "2026-12-02T13:19:21Z"
+        },
+        {
+          "timestamp": "2026-12-19T04:06:08.038798Z",
+          "stars": 12850,
+          "forks": 1498,
+          "open_issues": 32,
+          "last_commit": "2026-12-18T21:35:35Z"
         }
       ]
     },
@@ -20783,6 +20839,13 @@
           "forks": 1063,
           "open_issues": 164,
           "last_commit": "2026-12-11T19:33:01Z"
+        },
+        {
+          "timestamp": "2026-12-19T04:06:08.038798Z",
+          "stars": 9823,
+          "forks": 1064,
+          "open_issues": 164,
+          "last_commit": "2026-12-11T19:33:01Z"
         }
       ]
     },
@@ -23089,6 +23152,13 @@
         {
           "timestamp": "2026-12-17T04:52:19.947727Z",
           "stars": 8802,
+          "forks": 1517,
+          "open_issues": 297,
+          "last_commit": "2026-11-28T10:59:22Z"
+        },
+        {
+          "timestamp": "2026-12-19T04:06:08.038798Z",
+          "stars": 8801,
           "forks": 1517,
           "open_issues": 297,
           "last_commit": "2026-11-28T10:59:22Z"
@@ -25401,6 +25471,13 @@
           "forks": 391,
           "open_issues": 190,
           "last_commit": "2023-06-30T13:14:01Z"
+        },
+        {
+          "timestamp": "2026-12-19T04:06:08.038798Z",
+          "stars": 6866,
+          "forks": 391,
+          "open_issues": 190,
+          "last_commit": "2023-06-30T13:14:01Z"
         }
       ]
     },
@@ -27710,6 +27787,13 @@
           "forks": 736,
           "open_issues": 30,
           "last_commit": "2026-12-12T09:28:55Z"
+        },
+        {
+          "timestamp": "2026-12-19T04:06:08.038798Z",
+          "stars": 6743,
+          "forks": 735,
+          "open_issues": 30,
+          "last_commit": "2026-12-12T09:28:55Z"
         }
       ]
     },
@@ -30015,6 +30099,13 @@
         },
         {
           "timestamp": "2026-12-17T04:52:19.947727Z",
+          "stars": 5574,
+          "forks": 301,
+          "open_issues": 140,
+          "last_commit": "2019-02-11T10:54:12Z"
+        },
+        {
+          "timestamp": "2026-12-19T04:06:08.038798Z",
           "stars": 5574,
           "forks": 301,
           "open_issues": 140,
@@ -32328,6 +32419,13 @@
           "forks": 907,
           "open_issues": 67,
           "last_commit": "2026-12-14T01:15:01Z"
+        },
+        {
+          "timestamp": "2026-12-19T04:06:08.038798Z",
+          "stars": 4105,
+          "forks": 907,
+          "open_issues": 67,
+          "last_commit": "2026-12-14T01:15:01Z"
         }
       ]
     },
@@ -34637,6 +34735,13 @@
           "forks": 228,
           "open_issues": 29,
           "last_commit": "2026-09-12T09:07:19Z"
+        },
+        {
+          "timestamp": "2026-12-19T04:06:08.038798Z",
+          "stars": 3686,
+          "forks": 228,
+          "open_issues": 29,
+          "last_commit": "2026-09-12T09:07:19Z"
         }
       ]
     },
@@ -36942,6 +37047,13 @@
         },
         {
           "timestamp": "2026-12-17T04:52:19.947727Z",
+          "stars": 2351,
+          "forks": 135,
+          "open_issues": 1,
+          "last_commit": "2026-06-07T17:52:11Z"
+        },
+        {
+          "timestamp": "2026-12-19T04:06:08.038798Z",
           "stars": 2351,
           "forks": 135,
           "open_issues": 1,
@@ -39255,6 +39367,13 @@
           "forks": 910,
           "open_issues": 356,
           "last_commit": "2026-12-11T10:57:56Z"
+        },
+        {
+          "timestamp": "2026-12-19T04:06:08.038798Z",
+          "stars": 2164,
+          "forks": 910,
+          "open_issues": 357,
+          "last_commit": "2026-12-18T09:57:43Z"
         }
       ]
     },
@@ -41560,6 +41679,13 @@
         },
         {
           "timestamp": "2026-12-17T04:52:19.947727Z",
+          "stars": 1951,
+          "forks": 376,
+          "open_issues": 282,
+          "last_commit": "2026-11-14T20:48:56Z"
+        },
+        {
+          "timestamp": "2026-12-19T04:06:08.038798Z",
           "stars": 1951,
           "forks": 376,
           "open_issues": 282,
@@ -43873,6 +43999,13 @@
           "forks": 86,
           "open_issues": 8,
           "last_commit": "2026-12-15T23:00:33Z"
+        },
+        {
+          "timestamp": "2026-12-19T04:06:08.038798Z",
+          "stars": 811,
+          "forks": 86,
+          "open_issues": 7,
+          "last_commit": "2026-12-15T23:00:33Z"
         }
       ]
     },
@@ -46178,6 +46311,13 @@
         },
         {
           "timestamp": "2026-12-17T04:52:19.947727Z",
+          "stars": 687,
+          "forks": 22,
+          "open_issues": 5,
+          "last_commit": "2020-03-08T07:51:41Z"
+        },
+        {
+          "timestamp": "2026-12-19T04:06:08.038798Z",
           "stars": 687,
           "forks": 22,
           "open_issues": 5,
@@ -48491,6 +48631,13 @@
           "forks": 40,
           "open_issues": 78,
           "last_commit": "2026-12-07T13:44:25Z"
+        },
+        {
+          "timestamp": "2026-12-19T04:06:08.038798Z",
+          "stars": 394,
+          "forks": 40,
+          "open_issues": 78,
+          "last_commit": "2026-12-07T13:44:25Z"
         }
       ]
     },
@@ -50796,6 +50943,13 @@
         },
         {
           "timestamp": "2026-12-17T04:52:19.947727Z",
+          "stars": 315,
+          "forks": 56,
+          "open_issues": 41,
+          "last_commit": "2026-10-05T23:20:26Z"
+        },
+        {
+          "timestamp": "2026-12-19T04:06:08.038798Z",
           "stars": 315,
           "forks": 56,
           "open_issues": 41,
